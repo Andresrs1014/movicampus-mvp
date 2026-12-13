@@ -27,7 +27,7 @@ export function RouteDetail({ route, onBack }: RouteDetailProps) {
       <div className="detail__grid">
         <section className="detail__panel" aria-labelledby="detail-stops">
           <h2 id="detail-stops" className="detail__heading">Paraderos</h2>
-          <ol className="stops">
+          <ol className="stops" aria-label="Paraderos en orden">
             {route.stops.map((stop, index) => (
               <li
                 key={`${stop.name}-${index}`}

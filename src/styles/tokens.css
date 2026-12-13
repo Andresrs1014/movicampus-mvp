@@ -56,5 +56,6 @@
   --size-field-min: 12rem;
   --size-card-min: 18rem;
   --size-dot: 0.75rem;
+  --size-viewport: 100vh;
   --transition: 150ms ease;
 }
