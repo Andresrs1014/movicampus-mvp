@@ -64,15 +64,15 @@ describe('Flujo principal: filtrar → ver ruta → abrir detalle', () => {
 
 describe('Vistas de extensión', () => {
   it.each([
-    ['Gestión', 'Gestión de información', 'integrante 3'],
-    ['Reportes', 'Reportes', 'integrante 4'],
-    ['Iniciar sesión', 'Iniciar sesión', 'integrante 2'],
-  ])('%s es navegable y está marcada como pendiente', async (button, title, owner) => {
+    ['Gestión', 'Gestión de información'],
+    ['Reportes', 'Reportes'],
+    ['Iniciar sesión', 'Iniciar sesión'],
+  ])('%s es navegable y se anuncia para una próxima versión', async (button, title) => {
     const user = userEvent.setup();
     render(<App />);
     await user.click(screen.getByRole('button', { name: button }));
     expect(screen.getByRole('heading', { level: 1, name: title })).toBeInTheDocument();
-    expect(screen.getByText(new RegExp(`Pendiente · ${owner}`))).toBeInTheDocument();
+    expect(screen.getByText('Próxima versión')).toBeInTheDocument();
   });
 
   it('desde Login se llega a Registro', async () => {
