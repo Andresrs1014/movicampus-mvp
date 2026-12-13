@@ -1,4 +1,4 @@
-/** Vistas navegables de la app. Cada integrante implementa la(s) suya(s). */
+/** Vistas navegables de la app. */
 export type View =
   | 'inicio'
   | 'rutas'
