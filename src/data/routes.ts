@@ -1,0 +1,161 @@
+import type { Route } from '../types/route';
+
+/** Aviso visible en la interfaz: ningún dato de este archivo es real. */
+export const SAMPLE_DATA_NOTICE =
+  'Datos de ejemplo ficticios: las rutas, paraderos y horarios no son información real de la institución.';
+
+export const routes: Route[] = [
+  {
+    id: 'r-04',
+    code: 'R-04',
+    name: 'Laureles → Campus',
+    direction: 'hacia',
+    transport: 'Transporte institucional',
+    stops: [
+      { name: 'Laureles', note: 'Punto de salida' },
+      { name: 'Estadio' },
+      { name: 'Conquistadores' },
+      { name: 'Ciudad del Río' },
+      { name: 'Campus', note: 'Punto de llegada' },
+    ],
+    schedules: [
+      { days: 'Lunes a viernes', times: ['06:15', '06:45', '07:15', '12:30'] },
+      { days: 'Sábado', times: ['07:00'] },
+    ],
+    observations: 'Presenta el carné al subir. Ruta de ejemplo.',
+    updatedAt: '2026-11-02',
+    active: true,
+  },
+  {
+    id: 'r-07',
+    code: 'R-07',
+    name: 'Belén → Campus',
+    direction: 'hacia',
+    transport: 'Transporte institucional',
+    stops: [
+      { name: 'Belén', note: 'Punto de salida' },
+      { name: 'Rosales' },
+      { name: 'Las Playas' },
+      { name: 'Campus', note: 'Punto de llegada' },
+    ],
+    schedules: [
+      { days: 'Lunes a viernes', times: ['06:30', '07:00', '07:30', '13:00'] },
+      { days: 'Sábado', times: ['07:30'] },
+    ],
+    observations: 'Cupo limitado en la salida de las 07:00. Ruta de ejemplo.',
+    updatedAt: '2026-09-18',
+    active: true,
+  },
+  {
+    id: 'r-11',
+    code: 'R-11',
+    name: 'Campus → Envigado',
+    direction: 'desde',
+    transport: 'Transporte institucional',
+    stops: [
+      { name: 'Campus', note: 'Punto de salida' },
+      { name: 'Ciudad del Río' },
+      { name: 'Zona Industrial' },
+      { name: 'Envigado', note: 'Punto de llegada' },
+    ],
+    schedules: [
+      { days: 'Lunes a viernes', times: ['12:30', '17:30', '18:30', '21:10'] },
+      { days: 'Sábado', times: ['13:10'] },
+    ],
+    observations: 'Sale 10 minutos después del cierre de clases. Ruta de ejemplo.',
+    updatedAt: '2026-11-02',
+    active: true,
+  },
+  {
+    id: 'r-02',
+    code: 'R-02',
+    name: 'El Poblado → Campus',
+    direction: 'hacia',
+    transport: 'Transporte público',
+    stops: [
+      { name: 'El Poblado', note: 'Estación de referencia' },
+      { name: 'Ciudad del Río', note: 'Bajarse aquí' },
+      { name: 'Campus', note: 'Caminata de 8 minutos' },
+    ],
+    schedules: [
+      { days: 'Lunes a viernes', times: ['06:00', '06:10', '06:20', '12:00', '12:10', '18:00', '18:10'] },
+      { days: 'Sábado', times: ['07:00', '07:10', '13:00'] },
+    ],
+    observations: 'Frecuencia aproximada de 10 minutos. Ruta de ejemplo.',
+    updatedAt: '2026-10-28',
+    active: true,
+  },
+  {
+    id: 'r-09',
+    code: 'R-09',
+    name: 'Campus → Laureles',
+    direction: 'desde',
+    transport: 'Transporte institucional',
+    stops: [
+      { name: 'Campus', note: 'Punto de salida' },
+      { name: 'Ciudad del Río' },
+      { name: 'Conquistadores' },
+      { name: 'Estadio' },
+      { name: 'Laureles', note: 'Punto de llegada' },
+    ],
+    schedules: [
+      { days: 'Lunes a viernes', times: ['12:15', '17:45', '18:10', '21:10', '22:10'] },
+      { days: 'Sábado', times: ['13:10'] },
+    ],
+    observations: 'Última salida a las 22:10. Ruta de ejemplo.',
+    updatedAt: '2026-11-02',
+    active: true,
+  },
+  {
+    id: 'r-12',
+    code: 'R-12',
+    name: 'Campus → Belén',
+    direction: 'desde',
+    transport: 'Transporte público',
+    stops: [
+      { name: 'Campus', note: 'Paradero sobre la carrera, a 3 cuadras' },
+      { name: 'Las Playas' },
+      { name: 'Rosales' },
+      { name: 'Belén', note: 'Punto de llegada' },
+    ],
+    schedules: [
+      { days: 'Lunes a viernes', times: ['11:30', '12:00', '15:00', '17:30', '19:00'] },
+    ],
+    observations: 'Sin servicio los sábados. Ruta de ejemplo.',
+    updatedAt: '2026-08-30',
+    active: true,
+  },
+  {
+    id: 'r-15',
+    code: 'R-15',
+    name: 'Sabaneta → Campus',
+    direction: 'hacia',
+    transport: 'Vehículo personal',
+    stops: [
+      { name: 'Sabaneta', note: 'Tu ubicación' },
+      { name: 'Envigado' },
+      { name: 'Campus', note: 'Acceso vehicular, mostrar carné' },
+    ],
+    schedules: [
+      { days: 'Lunes a viernes', times: ['05:30', '12:00', '17:30'] },
+    ],
+    observations: 'Horarios de apertura del parqueadero del campus. Ruta de ejemplo.',
+    updatedAt: '2026-10-05',
+    active: true,
+  },
+  {
+    id: 'r-20',
+    code: 'R-20',
+    name: 'Robledo → Campus',
+    direction: 'hacia',
+    transport: 'Transporte público',
+    stops: [
+      { name: 'Robledo', note: 'Punto de salida' },
+      { name: 'Campus', note: 'Punto de llegada' },
+    ],
+    schedules: [{ days: 'Lunes a viernes', times: ['06:30'] }],
+    observations: 'Ruta desactivada: no debe aparecer en el listado. Ruta de ejemplo.',
+    updatedAt: '2026-07-01',
+    active: false,
+  },
+];
