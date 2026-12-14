@@ -10,6 +10,8 @@ Funcionalidad principal: **consulta de rutas y horarios** (filtros por barrio de
 
 Referencia de diseño: prototipo de alta fidelidad de la Act. 2 (Figma, UI Kit: azul `#2563C7`, azul oscuro `#17365D`, azul claro `#EAF2FC`, gris `#F5F7FA` / `#64748B`, Inter).
 
+**Aplicación desplegada:** https://andresrs1014.github.io/movicampus-mvp/
+
 ## Requisitos
 Node 20 o superior (probado con Node 24) y npm.
 
