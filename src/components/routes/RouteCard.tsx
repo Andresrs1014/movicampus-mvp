@@ -1,4 +1,4 @@
-import { SHIFT_LABELS, previewDepartures } from '../../services/routeService';
+import { SHIFT_LABELS, previewSchedule } from '../../services/routeService';
 import type { Route, Shift } from '../../types/route';
 
 interface RouteCardProps {
@@ -10,8 +10,9 @@ interface RouteCardProps {
 
 /** Tarjeta de una ruta en el listado: código, nombre, sentido, salidas y acceso al detalle. */
 export function RouteCard({ route, shift = '', onSelect }: RouteCardProps) {
-  const departures = previewDepartures(route, shift);
-  const departuresLabel = shift === '' ? (route.schedules[0]?.days ?? 'Salidas') : SHIFT_LABELS[shift];
+  const preview = previewSchedule(route, shift);
+  const departures = preview?.times ?? [];
+  const departuresLabel = [preview?.days, shift && SHIFT_LABELS[shift]].filter(Boolean).join(' · ');
   const toward = route.direction === 'hacia';
 
   return (

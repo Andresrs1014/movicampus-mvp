@@ -25,7 +25,7 @@ describe('RouteCard', () => {
 
   it('resume solo las salidas de la jornada elegida', () => {
     render(<RouteCard route={toward} shift="tarde" onSelect={() => {}} />);
-    expect(screen.getByText('Salidas · Tarde')).toBeInTheDocument();
+    expect(screen.getByText('Salidas · Lunes a viernes · Tarde')).toBeInTheDocument();
     expect(screen.getByText('12:30')).toBeInTheDocument();
   });
 
