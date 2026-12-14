@@ -8,7 +8,7 @@ export const SHIFT_LABELS: Record<Shift, string> = {
 
 /** Rango horario de cada jornada (texto para mostrar en la interfaz). */
 export const SHIFT_RANGES: Record<Shift, string> = {
-  manana: 'antes de las 12:00',
+  manana: '5:00 a 12:00',
   tarde: '12:00 a 18:00',
   noche: '18:00 en adelante',
 };
