@@ -95,6 +95,17 @@ describe('salidas', () => {
     expect(previewDepartures(route, 'tarde')).toEqual(['12:30']);
   });
 
+  it('previewDepartures no mezcla horas de días distintos', () => {
+    const twoDays = {
+      ...route,
+      schedules: [
+        { days: 'Lunes a viernes', times: ['06:15'] },
+        { days: 'Sábado', times: ['07:00'] },
+      ],
+    };
+    expect(previewDepartures(twoDays, 'manana')).toEqual(['06:15']);
+  });
+
   it('previewDepartures devuelve vacío si la ruta no tiene horarios', () => {
     expect(previewDepartures({ ...route, schedules: [] }, '')).toEqual([]);
   });

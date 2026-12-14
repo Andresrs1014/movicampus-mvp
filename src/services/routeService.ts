@@ -8,7 +8,7 @@ export const SHIFT_LABELS: Record<Shift, string> = {
 
 /** Rango horario de cada jornada (texto para mostrar en la interfaz). */
 export const SHIFT_RANGES: Record<Shift, string> = {
-  manana: '6:00 a 12:00',
+  manana: 'antes de las 12:00',
   tarde: '12:00 a 18:00',
   noche: '18:00 en adelante',
 };
@@ -57,10 +57,20 @@ export function departuresInShift(route: Route, shift: Shift): string[] {
   return [...new Set(times)].sort();
 }
 
-/** Salidas que resume la tarjeta: las de la jornada elegida o, sin jornada, las del primer grupo de días. */
+/**
+ * Grupo de días que resume la tarjeta: el primero o, con jornada elegida, el primero que tenga
+ * salidas en ella. Nunca mezcla horas de días distintos.
+ */
+export function previewSchedule(route: Route, shift: Shift | ''): { days: string; times: string[] } | undefined {
+  for (const { days, times } of route.schedules) {
+    const matching = times.filter((time) => shift === '' || shiftOf(time) === shift).sort();
+    if (matching.length > 0) return { days, times: matching };
+  }
+  return undefined;
+}
+
 export function previewDepartures(route: Route, shift: Shift | ''): string[] {
-  if (shift !== '') return departuresInShift(route, shift);
-  return [...(route.schedules[0]?.times ?? [])].sort();
+  return previewSchedule(route, shift)?.times ?? [];
 }
 
 /** Salidas de un grupo de días agrupadas por jornada. */
