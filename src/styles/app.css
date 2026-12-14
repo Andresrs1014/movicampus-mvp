@@ -296,3 +296,8 @@ body {
   }
   .detail__grid { grid-template-columns: 1fr 1.4fr; align-items: start; }
 }
+
+/* La tabla de salidas se desplaza dentro de su panel, no la página. */
+.detail__panel {
+  min-width: 0;
+}
