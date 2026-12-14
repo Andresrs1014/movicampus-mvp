@@ -1,52 +1,31 @@
-Resultados de pruebas · MoviCampus MVP
-Fecha de ejecucion: 2026-12-12 19:28  ·  Node v24.15.0
-
-===== npm test =====
-
-> movicampus-mvp@0.1.0 test
-> vitest run
-
-
- RUN  v5.1.2 C:/Users/USUARIO/Desktop/ibero_6_semestre/Analisis y diseño de sistemas/entrega_act3/mvp
-
-
- Test Files  5 passed (5)
-      Tests  44 passed (44)
-   Start at  19:28:02
-   Duration  3.60s (environment 62%, tests 16%, setup 13%, import 7%, transform 1%, worker 1%)
-
-
-===== npm run test:coverage =====
 
 > movicampus-mvp@0.1.0 test:coverage
 > vitest run --coverage
 
 
- RUN  v5.1.2 C:/Users/USUARIO/Desktop/ibero_6_semestre/Analisis y diseño de sistemas/entrega_act3/mvp
+ RUN  v5.1.2 C:/Users/USUARIO/Desktop/ibero_6_semestre/Analisis y diseño de sistemas/act3/mvp
       Coverage enabled with v8
 
 
  Test Files  5 passed (5)
-      Tests  44 passed (44)
-   Start at  19:28:07
-   Duration  3.50s (environment 59%, tests 18%, setup 13%, import 7%, worker 2%, transform 1%)
+      Tests  45 passed (45)
+   Start at  19:08:41
+   Duration  5.24s (environment 61%, setup 15%, tests 13%, import 7%, worker 2%, transform 2%)
 
- % Coverage report from v8
+[34m % [39m[2mCoverage report from [22m[33mv8[39m
 -------------------|---------|----------|---------|---------|-------------------
 File               | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
 -------------------|---------|----------|---------|---------|-------------------
-All files          |     100 |    95.77 |     100 |     100 |                   
+All files          |     100 |    97.26 |     100 |     100 |                   
  src               |     100 |       95 |     100 |     100 |                   
   App.tsx          |     100 |       95 |     100 |     100 | 48                
- ...ponents/routes |     100 |    96.42 |     100 |     100 |                   
-  RouteCard.tsx    |     100 |     90.9 |     100 |     100 | 14                
  src/hooks         |     100 |       50 |     100 |     100 |                   
   useNavigation.ts |     100 |       50 |     100 |     100 | 20                
 -------------------|---------|----------|---------|---------|-------------------
 
 =============================== Coverage summary ===============================
-Statements   : 100% ( 117/117 )
-Branches     : 95.77% ( 68/71 )
-Functions    : 100% ( 70/70 )
-Lines        : 100% ( 100/100 )
+Statements   : 100% ( 122/122 )
+Branches     : 97.26% ( 71/73 )
+Functions    : 100% ( 72/72 )
+Lines        : 100% ( 104/104 )
 ================================================================================
